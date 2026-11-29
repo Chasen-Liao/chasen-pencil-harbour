@@ -4,7 +4,7 @@
 
 整个场景打包在**单个 HTML 文件**里（three.js 已内联），零依赖、零构建、无外部请求，双击就能跑。
 
-- 在线体验：<!-- live-url -->（部署后填写）
+- 在线体验：<https://chasen-pencil-harbour.vercel.app>
 - 技术：原生 HTML/CSS/JS + three.js（内联），Vercel 静态托管
 
 ## 操作
