@@ -1,0 +1,16 @@
+# Vercel CLI
+.vercel
+
+# 依赖（本项目为纯静态单文件，仅作兜底）
+node_modules
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
